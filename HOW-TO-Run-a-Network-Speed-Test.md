@@ -1,0 +1,15 @@
+## HOW TO: Run A Network Speed Test
+To run a network speed test, do the following:
+1. Tap the Internet speed area on the skin to go to the Speed Test page.
+2. Click the `Run Speed Test` button. This will launch your browser and open the `speedtest.net` website, reset your speed statistics, and prepare for a new run (the skin will start monitoring your network performance at this point).
+3. From the `speedtest.net` website, click the `Go` button to launch the test.
+4. When the test is complete, click the return arrow at the bottom of the Alien skin Speed Test page to navigate back to the main page (the skin will stop monitoring your network performance at this point).
+
+#### NOTE 1:
+The skin reports your upload and download speeds as the peak average value over an approximately four second interval. This is not the same as what speedtest.net is doing, but it should be fairly close as long as your network speeds do not vary greatly during the test period.
+
+#### NOTE 2:
+This skin uses Rainmeter's `NetIn` and `NetOut` measures to monitor the upload and download speeds of the currently active adapter. You may notice impossibly high values being reported (for example, a wireless adapter capable of at best 450 megabits/sec reporting near gigabit speeds). This is a known issue with Rainmeter and is typically caused by virtual network adapters. If you want a more accurate measurement, you can install the [Gadgets](https://github.com/SilverAzide/Gadgets#readme) suite and from there install the [NetMonitor service](https://github.com/SilverAzide/Gadgets/wiki/INFO-Network-statistics-monitoring#info-network-statistics-monitoring).
+
+#### NOTE 3:
+If you would like to use a different speed test service, right click the skin and select the `Alen settings` option from the menu. Set the `SpeedTestProvider` variable to the URL of your preferred provider.
